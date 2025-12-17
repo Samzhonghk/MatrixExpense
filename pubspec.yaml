@@ -1,0 +1,71 @@
+name: matrix_expense
+description: "A Matrix-themed expense tracker with AI capabilities."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Backend & Auth
+  supabase_flutter: ^2.3.3
+  
+  # AI & Voice
+  google_generative_ai: ^0.4.6
+  # speech_to_text: ^7.0.0
+  vosk_flutter: any
+  
+  # Payments
+  flutter_stripe: ^12.0.0
+  
+  # UI & Navigation
+  go_router: ^13.2.0
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.6
+  
+  # Utilities
+  intl: ^0.20.0
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+  json_annotation: ^4.8.1
+  path_provider: ^2.1.2
+  permission_handler: ^12.0.1
+  http: ^1.6.0
+  image_picker: ^1.2.1
+  google_mlkit_text_recognition: ^0.15.0
+  google_sign_in: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Code Generation
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.3.9
+  json_serializable: ^6.7.1
+  
+  # Lints
+  flutter_lints: ^3.0.1
+
+dependency_overrides:
+  permission_handler: ^12.0.1
+  http: ^1.6.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  
+  assets:
+    - assets/images/
+    - assets/fonts/
+    - assets/models/

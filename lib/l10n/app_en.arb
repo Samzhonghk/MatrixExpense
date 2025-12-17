@@ -1,0 +1,110 @@
+{
+  "appTitle": "Matrix Expense",
+  "welcomeMessage": "Welcome to the Real World.",
+  "addExpense": "Add Expense",
+  "uploadData": "UPLOAD DATA",
+  "processing": "PROCESSING...",
+  "uploadToMainframe": "UPLOAD TO MAINFRAME",
+  "describeTransaction": "Describe your transaction naturally.\nExample: \"Lunch at Burger King for $15 yesterday\"",
+  "enterTransactionData": "Enter transaction data...",
+  "systemAccess": "SYSTEM ACCESS",
+  "identityEmail": "IDENTITY (EMAIL)",
+  "accessCodePassword": "ACCESS CODE (PASSWORD)",
+  "jackIn": "JACK IN",
+  "newConstruct": "NEW CONSTRUCT? INITIALIZE HERE",
+  "initializeConstruct": "INITIALIZE CONSTRUCT",
+  "initialize": "INITIALIZE",
+  "alreadyConnected": "ALREADY CONNECTED? JACK IN",
+  "upgradeConstruct": "UPGRADE CONSTRUCT",
+  "unlockPotential": "UNLOCK FULL POTENTIAL",
+  "upgradeBenefits": "• Unlimited AI Transactions\n• Voice Command Access\n• Advanced Analytics\n• Priority Support",
+  "statusUnlocked": "STATUS: UNLOCKED",
+  "upgradePrice": "UPGRADE - $4.99/MO",
+  "limitReachedTitle": "LIMIT REACHED",
+  "limitReachedMessage": "Free constructs are limited to 30 entries. Upgrade to unlock full potential.",
+  "cancel": "CANCEL",
+  "upgrade": "UPGRADE",
+  "noDataFound": "NO DATA FOUND IN THE MATRIX",
+  "systemError": "SYSTEM ERROR: {error}",
+  "@systemError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "pressToStartVoice": "Press button to start voice tracking",
+  "initFailed": "Initialization failed: {error}",
+  "@initFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "restartApp": "Please restart app completely (Hot Restart caused service lock)",
+  "voiceInput": "Voice Input",
+  "textInput": "Text Input",
+  "settings": "Settings",
+  "performanceMode": "Performance Mode",
+  "pushNotifications": "Push Notifications",
+  "autoBackup": "Auto Backup",
+  "biometrics": "Biometrics",
+  "language": "Language",
+  "success": "Success!",
+  "subtitle": "AI Smart Expense System",
+  "welcomeBack": "Welcome Back",
+  "monthlyExpense": "Monthly Expense",
+  "billCount": "Bill Count",
+  "freeVersion": "Free Version",
+  "logoutTitle": "Logout",
+  "logoutMessage": "Are you sure you want to logout?",
+  "confirmLogout": "Logout",
+  "navHome": "Home",
+  "navBills": "Bills",
+  "navStats": "Stats",
+  "navSettings": "Settings",
+  "aiAnalysisTitle": "AI Financial Analysis",
+  "clickToRefresh": "Click refresh button to generate report",
+  "noDataAnalysis": "No data available for analysis",
+  "noBills": "No bills",
+  "editProfile": "Edit Profile",
+  "nickname": "Nickname",
+  "save": "Save",
+  "subscriptionStatus": "Subscription Status",
+  "premiumMember": "Premium Member",
+  "freeUser": "Free User",
+  "upgradeSuccess": "Upgrade Successful!",
+  "upgradeMembership": "Upgrade Membership",
+  "changeNickname": "Change nickname",
+  "logout": "Logout",
+  "healthScore": "Health Score",
+  "spendingTrends": "Spending Trends",
+  "financialAdvice": "Financial Advice",
+  "wealthGuidance": "Wealth Guidance",
+  "loginTitle": "User Login",
+  "emailLabel": "Email Account",
+  "passwordLabel": "Password",
+  "loginButton": "Login Now",
+  "googleLogin": "Google Login",
+  "noAccount": "No account? ",
+  "registerLink": "Register Now",
+  "registerTitle": "User Register",
+  "setPassword": "Set Password",
+  "googleLoginRegister": "Google Register/Login",
+  "hasAccount": "Already have an account? ",
+  "loginLink": "Login Now",
+  "inputRequired": "Please enter {label}",
+  "passwordLength": "Password must be at least 6 characters",
+  "registerSuccess": "Registration successful, please check your email",
+  "registrationDate": "Registration Date: {date}",
+  "@registrationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "verified": "Verified",
+  "downgradeMembership": "Downgrade to Free"
+}
