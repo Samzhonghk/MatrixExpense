@@ -35,7 +35,7 @@ app.post('/payment-sheet', async (req, res) => {
       paymentIntent: paymentIntent.client_secret,
       ephemeralKey: ephemeralKey.secret,
       customer: customer.id,
-      publishableKey: 'pk_test_51Sdn5qJBh7faycYhNa4hYWNJIkPiFtQFsEusplrEOOzJbulW6wZTjQ7mQ0Bk7BYFW83qikTSsulMW6SRO77HGA5U00zC7Wmn27'
+      publishableKey: 'pk_test_YOUR_STRIPE_PUBLISHABLE_KEY'
     });
   } catch (e) {
     console.error(e);
